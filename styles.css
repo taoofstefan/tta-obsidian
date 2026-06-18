@@ -1,0 +1,80 @@
+/* Text Theme Analyzer — dashboard view */
+
+.tta-dashboard-view {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.tta-dashboard-header {
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+  padding: 0.4em 0.6em;
+  border-bottom: 1px solid var(--background-modifier-border);
+}
+
+.tta-dashboard-header .tta-status {
+  color: var(--text-muted);
+  font-size: var(--font-ui-small);
+  flex: 1;
+}
+
+.tta-dashboard-progress {
+  max-height: 9em;
+  overflow-y: auto;
+  padding: 0.4em 0.6em;
+  font-family: var(--font-monospace);
+  font-size: var(--font-smaller);
+  background: var(--background-secondary);
+  border-bottom: 1px solid var(--background-modifier-border);
+  white-space: pre-wrap;
+  display: none;
+}
+
+.tta-dashboard-progress.is-active {
+  display: block;
+}
+
+.tta-dashboard-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.tta-dashboard-iframe {
+  flex: 1;
+  width: 100%;
+  border: none;
+  background: #fff;
+}
+
+.tta-dashboard-empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  color: var(--text-muted);
+}
+
+/* Error modal */
+.tta-error-modal .modal-title {
+  color: var(--text-error);
+}
+.tta-error-modal .tta-error-body {
+  font-family: var(--font-monospace);
+  font-size: var(--font-smaller);
+  white-space: pre-wrap;
+  max-height: 40vh;
+  overflow-y: auto;
+  background: var(--background-secondary);
+  padding: 0.6em;
+  border-radius: 4px;
+}
+.tta-error-modal .tta-error-actions {
+  display: flex;
+  gap: 0.5em;
+  justify-content: flex-end;
+  margin-top: 0.8em;
+}
