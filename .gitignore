@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Build output (esbuild bundles to dist/main.js for release, or straight into the
+# dev vault — see esbuild.config.mjs).
+dist/
+main.js
+main.js.map
+
+# Local-only files. The dev vault path is sensitive (a user's real Obsidian vault).
+# It must NEVER be committed. Keep it in .dev-vault.local / env, not in source.
+*.local
+.dev-vault.local
+
+# Obsidian plugin runtime settings (incl. the vault path) live inside the vault's
+# plugin folder, never in this repo. Listed defensively in case one leaks in.
+data.json
+
+# Logs / OS
+*.log
+.DS_Store

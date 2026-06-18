@@ -1,0 +1,10 @@
+{
+	"id": "text-theme-analyzer",
+	"name": "Text Theme Analyzer",
+	"version": "0.1.0",
+	"minAppVersion": "1.0.0",
+	"description": "Run the text-theme-analyzer (tta) CLI on your vault and render the dashboard in a pane.",
+	"author": "Stefan",
+	"authorUrl": "https://github.com/taoofstefan",
+	"isDesktopOnly": true
+}

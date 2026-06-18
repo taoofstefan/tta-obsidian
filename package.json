@@ -1,0 +1,20 @@
+{
+  "name": "tta-obsidian",
+  "version": "0.1.0",
+  "description": "Obsidian plugin for text-theme-analyzer (tta): run the CLI and render the dashboard in a pane.",
+  "main": "main.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node esbuild.config.mjs --watch",
+    "build": "node esbuild.config.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "builtin-modules": "^4.0.0",
+    "esbuild": "^0.24.0",
+    "obsidian": "^1.13.0",
+    "typescript": "^5.7.0"
+  }
+}
